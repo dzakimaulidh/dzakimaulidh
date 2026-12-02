@@ -3,7 +3,7 @@
      Sumber data: LinkedIn linkedin.com/in/dzakimaulid + GitHub dzakimaulidh
      Tema : Electric Blue 0d6efd x Dark 1a1a1a
      Icon : skillicons.dev + iconify (lucide) + shields.io
-     Stats: lowlighter/metrics (workflow metrics.yml) + streak-stats
+     Stats: lowlighter/metrics (workflow metrics.yml)
      Snake: Platane/snk (workflow snake.yml)
      ============================================================ -->
 
@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/dzakimaulidh">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0D6EFD&center=true&vCenter=true&repeat=true&width=800&height=45&lines=%3E+Full-Stack+Developer+%26+IT+Systems+Architect;%3E+Technical+SEO+%26+Web+Performance;%3E+AI+Automation+Specialist;%3E+DevSecOps+Enthusiast;%3E+Building+Jaki%3A+a+self-hosted+AI+assistant" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0D6EFD&center=true&vCenter=true&width=700&height=50&lines=Full-Stack+Developer;Technical+SEO+and+Web+Performance;AI+Automation+Specialist;DevSecOps+Enthusiast;Building+Jaki+AI+Assistant" alt="Full-Stack Developer | Technical SEO | AI Automation | DevSecOps" />
   </a>
 </p>
 
@@ -275,19 +275,15 @@ class Dzaki:
   <img src="https://raw.githubusercontent.com/dzakimaulidh/dzakimaulidh/main/github-metrics.svg" alt="GitHub Metrics (auto-generated dari akun dzakimaulidh)" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dzakimaulidh&theme=tokyonight&ring=0d6efd&fire=0d6efd&sideNums=ffffff&sideLabels=ffffff&currStreakLabel=ffffff&dates=ffffff&hide_border=true&background=20222e" alt="GitHub Streak Stats" />
-</p>
-
 <br>
 
 ## <img src="https://api.iconify.design/lucide/bug.svg?color=%230d6efd" width="28" align="center" alt="" /> Contribution Snake
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dzakimaulidh/dzakimaulidh/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakimaulidh/dzakimaulidh/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/dzakimaulidh/dzakimaulidh/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dzakimaulidh/dzakimaulidh/output/github-contribution-grid-snake-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakimaulidh/dzakimaulidh/output/github-contribution-grid-snake.svg?v=2">
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/dzakimaulidh/dzakimaulidh/output/github-contribution-grid-snake.svg?v=2">
   </picture>
 </p>
 

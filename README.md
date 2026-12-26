@@ -36,6 +36,9 @@
   <a href="https://dzakimaulid.web.id/">
     <img src="https://img.shields.io/badge/PLAY-SKY%20BRAWL-0d6efd?style=for-the-badge&labelColor=1a1a1a&logo=threedotjs&logoColor=white" alt="SKY BRAWL" />
   </a>
+       <a href="https://dzakimaulidh.itch.io/sky-brawl">
+    <img src="https://img.shields.io/badge/ITCH.IO-SKY%20BRAWL-fa5c5c?style=for-the-badge&labelColor=1a1a1a&logo=itchdotio&logoColor=white" alt="Sky Brawl on itch.io" />
+  </a>
   <a href="https://dzakimaulid.site/">
     <img src="https://img.shields.io/badge/LAB-dzakimaulid.site-0d6efd?style=for-the-badge&labelColor=1a1a1a&logo=googlechrome&logoColor=white" alt="Lab" />
   </a>

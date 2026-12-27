@@ -20,9 +20,11 @@
 <p align="center">
   <i>Membangun solusi digital end-to-end yang scalable, aman, dan stabil, dioptimalkan untuk mesin pencari, dari baris kode pertama sampai ke cloud.</i>
 </p>
-
 <p align="center">
   <img src="https://aiclub.id/badge/s00_01KXCXAH9A1MF6J7T706HBJ19Y.svg?style=pill&theme=dark" alt="AI Club Certification Badge" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=dzakimaulidh&label=PROFILE+VIEWS&color=0d6efd&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/dzakimaulidh?label=FOLLOWERS&style=for-the-badge&color=0d6efd&labelColor=1a1a1a&logo=github" alt="Followers" />
 </p>

@@ -62,7 +62,7 @@ class Dzaki:
     roles      = ["Full-Stack Engineer", "AI Automation Specialist", "DevSecOps Enthusiast"]
     expertise  = ["Technical SEO", "Web Performance", "AI Agents", "Network & Web Security"]
     stack      = ["Python", "Flask", "Laravel", "Node.js", "JavaScript", "Playwright", "Cloudflare"]
-    shipping   = ["Jaki", "SKY BRAWL", "CyberDeck", "AbsensiPro"]
+    shipping   = ["Jaki", "SKY BRAWL", "CyberDeck", "AbsensiPro","etc."]
     status     = "Open to work and freelance"
 
     def say_hi(self):
